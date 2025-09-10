@@ -4,7 +4,7 @@ class HomePageHeaderLocators:
     """Хедер"""
     logo_yandex = (By.XPATH, ".//a[@class = 'Header_LogoYandex__3TSOI']")
     logo_scooter = (By.XPATH, ".//a[@class = 'Header_LogoScooter__3lsAR']")
-    order_button = (By.XPATH, "(.//button[text() = 'Заказать'])[1]")
+    order_button = (By.XPATH, "//button[contains(text(), 'Заказать') and @class='Button_Button__ra12g']")
     order_status_button = (By.XPATH, ".//button[text() = 'Статус заказа']")
     number_order_field = (By.XPATH, ".//input[@class = 'Input_Input__1iN_Z Header_Input__xIoUq']")
     go_button = (By.XPATH, ".//button[text() = 'Go!']")
@@ -15,7 +15,7 @@ class HomePageHeaderLocators:
 class HomePageLocators:
     """Главная страница сервиса"""
     home_page_title = (By.XPATH, ".//div[@class = 'Home_Header__iJKdX']")
-    order_button = (By.XPATH, "(//button[text() = 'Заказать'])[2]")
+    order_button = (By.XPATH, "//button[contains(text(), 'Заказать') and @class='Button_Button__ra12g Button_Middle__1CSJM']")
     accept_cookies_button = (By.XPATH, "//button[@id = 'rcc-confirm-button']")
     questions_title = (By.XPATH, "//div[text() = 'Вопросы о важном']")
 
